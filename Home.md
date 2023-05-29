@@ -13,3 +13,4 @@ https://github.com/otaviomd12/CadernoJava
 https://github.com/otaviomd12/CadernoJava/blob/main/main.kt
 
 # 4 - Operadores Matemáticos Kotlin
+https://github.com/otaviomd12/CadernoJava/blob/main/Operadores%20Matematicos.kt
