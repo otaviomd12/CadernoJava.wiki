@@ -9,5 +9,7 @@
 # 2 - Variáveis java
 https://github.com/otaviomd12/CadernoJava
 
-# 3 - Ola mundo Kotlin e Variaveis
+# 3 - Olá mundo Kotlin e Variáveis
 https://github.com/otaviomd12/CadernoJava/blob/main/main.kt
+
+# 4 - Operadores Matemáticos Kotlin
