@@ -22,5 +22,6 @@ https://github.com/otaviomd12/CadernoJava/blob/main/Sua%20Idade.kt
 https://github.com/otaviomd12/CadernoJava/blob/main/Classes%20e%20objeto.kt
 
 # 7 - Classes Java
+https://github.com/otaviomd12/CadernoJava/blob/main/Classe%20e%20Objeto.java
 
 
