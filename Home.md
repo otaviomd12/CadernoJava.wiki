@@ -19,6 +19,7 @@ https://github.com/otaviomd12/CadernoJava/blob/main/Operadores%20Matematicos.kt
 https://github.com/otaviomd12/CadernoJava/blob/main/Sua%20Idade.kt
 
 # 6 - Classes Kotlin
+https://github.com/otaviomd12/CadernoJava/blob/main/Classes%20e%20objeto.kt
 
 # 7 - Classes Java
 
