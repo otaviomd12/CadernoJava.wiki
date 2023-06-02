@@ -25,7 +25,7 @@ https://github.com/otaviomd12/CadernoJava/blob/main/Classes%20e%20objeto.kt
 https://github.com/otaviomd12/CadernoJava/blob/main/Classe%20e%20Objeto.java
 
 # 8 - Métodos Java
-https://github.com/otaviomd12/CadernoJava
+https://github.com/otaviomd12/CadernoJava/blob/main/Metodos.java
 
 
 
