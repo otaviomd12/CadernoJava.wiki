@@ -28,6 +28,7 @@ https://github.com/otaviomd12/CadernoJava/blob/main/Classe%20e%20Objeto.java
 https://github.com/otaviomd12/CadernoJava/blob/main/Metodos.java
 
 # 9 - Funções Kotlin
+https://github.com/otaviomd12/CadernoJava/blob/main/Fun%C3%A7%C3%B5es%20K%20.kt
 
 
 
