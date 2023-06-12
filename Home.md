@@ -36,6 +36,8 @@ https://github.com/otaviomd12/CadernoJava/blob/main/Fun%C3%A7%C3%B5es%20K2.kt
 # 11 - Funções Kotlin 3
 https://github.com/otaviomd12/CadernoJava/blob/main/Fun%C3%A7%C3%B5es%20K3.kt
 
+# 12 - Classes kotli9n 2
+https://github.com/otaviomd12/CadernoJava/blob/main/Classes%20K2.kt
 
 
 
