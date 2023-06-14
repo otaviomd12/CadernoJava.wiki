@@ -57,17 +57,17 @@ coloque o código abaixo e dê play para ver o funcionamento:
        `println("Ok, digite outro numero: ")`
        `var num2=readLine()!!`
        `var numero2=num2.toInt()`
-   `var soma=numero1+numero2`
-   `println("A soma é: "+soma)`
-   `//agora inclua as funcionalidades de subtração multiplicação e divisão`
-   `var sub=numero1-numero2`
-   `var multi=numero1*numero2`
-   `var div=numero1/numero2`
-   `println("A subtração é: "+ sub)`
-   `println("A multiplicação é: "+ multi)`
-   `println("A Divisão é: "+ div)`
+       `var soma=numero1+numero2`
+       `println("A soma é: "+soma)`
+       `//agora inclua as funcionalidades de subtração multiplicação e divisão`
+       `var sub=numero1-numero2`
+       `var multi=numero1*numero2`
+       `var div=numero1/numero2`
+       `println("A subtração é: "+ sub)`
+       `println("A multiplicação é: "+ multi)`
+       `println("A Divisão é: "+ div)`
 
-`}`
+     `}`
 A função println()exibe uma mensagem na tela
 Em seguida a função readLine()!!solicita digitação do usuário e grava em uma variável
 a calculadora também solicita do usuário para digitar no teclado, mas todo dado digitado pelo usuário é entendido pelo interpretador kotlin como um dado String, ou seja como texto.
