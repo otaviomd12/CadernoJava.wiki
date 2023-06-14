@@ -44,7 +44,7 @@ Para programar uma calculadora 4 operações usando a linguagem Kotlin, faremos 
 
 coloque o código abaixo e dê play para ver o funcionamento:
 
-` fun main(args: Array<String>) {`
+     ` fun main(args: Array<String>) {`
     `// 1 - Faça um programa em kotlin que solicite dois numeros inteiros do usuario, o programa faz a soma desses números e exibe a resposta`
 
    `println("Qual seu nome?")`
